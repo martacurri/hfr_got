@@ -9,7 +9,10 @@ seasonal climatologies, and the evaluation of the kernel test.
 the three files per product, the meaning of all flags, the climatology method, known
 limitations, and short examples of how to read the files (Python, MATLAB).
 
-The scripts are run on the same unified data as WP1–WP3.
+The finished files (A, B and climatology for Total and each radial station) can be
+downloaded directly from the [data page](https://martacurri.github.io/hfr_got/data.html);
+the scripts below are only needed to reproduce them. They are run on the same unified
+data as WP1–WP3.
 
 ## The QC chain in short
 

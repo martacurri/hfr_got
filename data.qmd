@@ -18,3 +18,32 @@ range/bearing grid; the Total dataset is on a regular lat/lon grid.
 Source: [EU HFR Node ERDDAP](https://erddap.hfrnode.eu/erddap/griddap/). To
 reproduce or extend this dataset yourself, see `wp1/src/` and `wp1/scripts/`
 in this repository (requires the environment in `environment.yml`).
+
+## Quality-controlled data (WP4)
+
+The unified data after the integrated QC chain of [WP4](https://github.com/martacurri/hfr_got/tree/main/wp4):
+the existing EU HFR Node tests plus the new kernel test `KREV_QC`. Three files per
+product: **A — flagged** (nothing removed; all flags, choose your own selection),
+**B — clean** (ready to use) and the **seasonal climatology**. Before using them,
+read the [usage notes](https://github.com/martacurri/hfr_got/blob/main/wp4/WP4_usage_notes.md)
+(meaning of the flags, climatology method, known limitations, reading examples).
+
+| File | Description | Size | Download |
+|---|---|---|---|
+| `hfr_nadr_total_2021_present_qc.nc` | Total — A — flagged: original values and EU flags + `KREV_QC`, `KOUT_FLAG`, `QCflag_combined` | 328.7 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_total_2021_present_qc.nc) |
+| `hfr_nadr_total_2021_present_clean.nc` | Total — B — clean: vectors with `QCflag_combined` ≥ 3 set to NaN | 250.2 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_total_2021_present_clean.nc) |
+| `hfr_nadr_total_climatology_seasonal.nc` | Total — seasonal climatology from B (whole period, P1, P2) | 0.6 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_total_climatology_seasonal.nc) |
+| `hfr_nadr_auri_2021_present_qc.nc` | AURI — A — flagged: original values and EU flags + `KREV_QC`, `KOUT_FLAG`, `QCflag_combined` | 384.7 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_auri_2021_present_qc.nc) |
+| `hfr_nadr_auri_2021_present_clean.nc` | AURI — B — clean: vectors with `QCflag_combined` ≥ 3 set to NaN | 352.1 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_auri_2021_present_clean.nc) |
+| `hfr_nadr_auri_climatology_seasonal.nc` | AURI — seasonal climatology from B (whole period, P1, P2) | 0.3 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_auri_climatology_seasonal.nc) |
+| `hfr_nadr_pira_2021_present_qc.nc` | PIRA — A — flagged: original values and EU flags + `KREV_QC`, `KOUT_FLAG`, `QCflag_combined` | 350.3 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_pira_2021_present_qc.nc) |
+| `hfr_nadr_pira_2021_present_clean.nc` | PIRA — B — clean: vectors with `QCflag_combined` ≥ 3 set to NaN | 303.9 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_pira_2021_present_clean.nc) |
+| `hfr_nadr_pira_climatology_seasonal.nc` | PIRA — seasonal climatology from B (whole period, P1, P2) | 0.3 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_pira_climatology_seasonal.nc) |
+| `hfr_nadr_tri1_2021_present_qc.nc` | TRI1 — A — flagged: original values and EU flags + `KREV_QC`, `KOUT_FLAG`, `QCflag_combined` | 191.5 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_tri1_2021_present_qc.nc) |
+| `hfr_nadr_tri1_2021_present_clean.nc` | TRI1 — B — clean: vectors with `QCflag_combined` ≥ 3 set to NaN | 169.3 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_tri1_2021_present_clean.nc) |
+| `hfr_nadr_tri1_climatology_seasonal.nc` | TRI1 — seasonal climatology from B (whole period, P1, P2) | 0.2 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_tri1_climatology_seasonal.nc) |
+| `hfr_nadr_izol_2021_present_qc.nc` | IZOL — A — flagged: original values and EU flags + `KREV_QC`, `KOUT_FLAG`, `QCflag_combined` | 342.2 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_izol_2021_present_qc.nc) |
+| `hfr_nadr_izol_2021_present_clean.nc` | IZOL — B — clean: vectors with `QCflag_combined` ≥ 3 set to NaN | 251.0 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_izol_2021_present_clean.nc) |
+| `hfr_nadr_izol_climatology_seasonal.nc` | IZOL — seasonal climatology from B (whole period, P1, P2) | 0.2 MB | [Download](https://github.com/martacurri/hfr_got/releases/download/data-2021-present-v1/hfr_nadr_izol_climatology_seasonal.nc) |
+
+To reproduce these files, see `wp4/` in this repository.
