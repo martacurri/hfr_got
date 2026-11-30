@@ -14,6 +14,7 @@ code:
 | **[WP1](wp1/)** | System inventory: station metadata, operating parameters, measured variables, QC test thresholds, and data availability across the network — plus the pipeline that downloads and unifies the published data. |
 | **[WP2](wp2/)** | Effectiveness analysis of the existing EU HFR Node QC algorithms — inventories the current QC tests and quantifies what they catch across the archive — plus the analysis scripts. |
 | **[WP3](wp3/)** | New QC algorithms for anomalies the existing QC misses — k-means regime clustering, sliding-window kernels with an Isolation Forest anomaly score, and a new per-cell QC flag for non-physical reversals (divergence, convergence, shear) with a cross-station check — plus the scripts. |
+| **[WP4](wp4/)** | Application of all QC algorithms to the whole archive: an integrated QC chain (EU HFR Node tests + the new kernel test on complete and partial windows), flagged and clean datasets, seasonal climatologies, flag statistics and usage notes — plus the scripts. |
 
 ## Station map
 
@@ -27,6 +28,7 @@ frequency and manufacturer shown on hover.
 - **[`wp1/wp1.pdf`](wp1/wp1.pdf)** — *Collecting and editing metadata from HFR GOT* (Curri, 2026)
 - **[`wp2/wp2.pdf`](wp2/wp2.pdf)** — *Evaluation of the effectiveness of existing QC algorithms* (Curri, 2026)
 - **[`wp3/wp3.pdf`](wp3/wp3.pdf)** — *Development of new QC algorithms for the detection of anomalies that remain undetected by existing algorithms* (Curri, 2026)
+- **[`wp4/wp4.pdf`](wp4/wp4.pdf)** — *Application of all QC algorithms and generation of the corrected measurement dataset* (Curri, 2026)
 
 ## Data downloads
 

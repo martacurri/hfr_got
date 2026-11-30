@@ -16,3 +16,8 @@ __pycache__/
 wp3/data/processed/**/*.nc
 wp3/data/processed/kernels/
 wp3/outputs/
+
+# WP4 scripts: same rule as WP2/WP3 -- downloaded data, computed kernel files,
+# flagged/clean/climatology files and generated outputs are not checked in (see wp4/README.md)
+wp4/data/
+wp4/outputs/
